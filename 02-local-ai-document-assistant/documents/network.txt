@@ -1,0 +1,1 @@
+The fictional network interface uses DHCP by default.

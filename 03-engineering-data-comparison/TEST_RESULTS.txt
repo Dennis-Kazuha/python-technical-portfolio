@@ -1,0 +1,8 @@
+test_boundary (test_main.Tests.test_boundary) ... ok
+test_compare (test_main.Tests.test_compare) ... ok
+test_gui (test_main.Tests.test_gui) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.148s
+
+OK

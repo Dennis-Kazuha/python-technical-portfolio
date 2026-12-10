@@ -1,0 +1,9 @@
+test_bad_header (test_main.Tests.test_bad_header) ... ok
+test_nonfinite_threshold (test_main.Tests.test_nonfinite_threshold) ... ok
+test_same_path (test_main.Tests.test_same_path) ... ok
+test_sample (test_main.Tests.test_sample) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.002s
+
+OK

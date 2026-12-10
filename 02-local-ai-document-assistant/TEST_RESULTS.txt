@@ -1,0 +1,8 @@
+test_mock (test_main.Tests.test_mock) ... ok
+test_no_evidence (test_main.Tests.test_no_evidence) ... ok
+test_retrieve (test_main.Tests.test_retrieve) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.001s
+
+OK
